@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Números Quini 6</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="Logo Quini 6">
+    </header>
+
+    <main class="container">
+        <h1>Generador Estadístico</h1>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-modo="calientes">Más Salidores</button>
+            <button class="tab-btn" data-modo="atrasados">Más Atrasados</button>
+            <button class="tab-btn" data-modo="mixto">Mix Equilibrado</button>
+        </div>
+
+        <p class="subtitle" id="strategy-description"></p>
+        
+        <div class="number-container">
+            <div class="number-box"><span>?</span></div>
+            <div class="number-box"><span>?</span></div>
+            <div class="number-box"><span>?</span></div>
+            <div class="number-box"><span>?</span></div>
+            <div class="number-box"><span>?</span></div>
+            <div class="number-box"><span>?</span></div>
+        </div>
+        <button id="generate-btn">Generar Mi Jugada</button>
+    </main>
+
+    <footer>
+        <p>Generador no oficial. Datos estadísticos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+<!-- Un comentario para forzar el deploy -->
+</body>
+</html>
